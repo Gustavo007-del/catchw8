@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+</head>
+<body>
+  <!-- nav  -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="navbar-brand">
+        <span class="logo-bold">CATCH</span><span class="logo-highlight">W8</span>
+      </a>
+      <p class="logo-subtitle">COMPLETE CATCHWEIGHT MANAGEMENT ERP</p>
+      <ul class="navbar-menu">
+        <li><a href="#" class="nav-link" id="login-btn">Login</a></li>
+        <li><a href="#industries" class="nav-link" id="Industries-btn">Industries</a></li>
+        <li><a href="#integration" class="nav-link" id="Integration">Integration</a></li>
+        <li><a href="#iodooapps" class="nav-link" id="Odoo-btn">Odoo apps</a></li>
+        <li><a href="#contact" class="nav-link" id="contact-btn">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+ <!-- Login Modal -->
+ <div class="modal" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="loginModalLabel">Login</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="login-form">
+          <div class="mb-3">
+            <label for="username" class="form-label">Username</label>
+            <input type="text" class="form-control" id="username" placeholder="Enter your username">
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control" id="password" placeholder="Enter your password">
+          </div>
+          <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/scripts.js"></script>
+
+
+
+
+  <!-- Hero Section -->
+  <div class="hero-section" id="home">
+    <div class="container text-center">
+      <h1>
+        Manage your business with powerful <span class="highlight">ERP </span>solutions
+      </h1>
+      <p class="subtext">
+        All in one web based ERP solution enriched with Catchweight inventory feature. 
+        Maintain your inventory in dual units of measure. Ideal product for supply chain, FMCG etc.
+      </p>
+      <div class="email-cta">
+        <input type="email" placeholder="Email Address" class="form-control">
+        <button class="btn btn-primary">Free Demo</button>
+      </div>
+      <p class="catchweight-tagline">
+        #1 <span class="highlight">CATCHWEIGHT</span> SOLUTION SINCE 2017
+      </p>
+    </div>
+    <a href="#" class="download-brochure">Download Brochure</a>
+
+     <!-- Animated Circle -->
+  <div class="circle"></div>
+  <div class="circle circle-1"></div>
+  <div class="circle circle-2"></div>
+  <div class="circle circle-3"></div>
+  </div>
+
+  <div class="image-container">
+    <img src="images/full.png" alt="Dashboard Overview" class="dashboard-image">
+    <button class="youtube-button" onclick="openYouTube()">
+      <a id="play-video" class="video-play-button" >
+    </a>
+    
+    </button>
+  </div>
+  
+<!-- next section -->
+
+<section id="industry-section">
+  <h2>Choose your industry</h2>
+  <p>Explore ERP solutions by Industry and find a perfect match for your business.</p>
+  <div class="industry-slider-container">
+    <div class="industry-slider">
+      <div class="slide fruits">
+        <img src="images/fruits.webp" alt="Fruits Industry" />
+        <p>Fruits Industry</p>
+      </div>
+      <div class="slide fabric">
+        <img src="images/fabric.webp" alt="Fabric Industry" />
+        <p>Fabric Industry</p>
+      </div>
+      <div class="slide livestock">
+        <img src="images/live_stock.webp" alt="Livestock Industry" />
+        <p>Livestock Industry</p>
+      </div>
+      <div class="slide meat">
+        <img src="images/meet.webp" alt="Meat Industry" />
+        <p>Meat Industry</p>
+      </div>
+      <div class="slide electronics">
+        <img src="images/live_stock.webp" alt="Seafood Industries" />
+        <p>Seafood Industries</p>
+      </div>
+      <div class="slide textiles">
+        <img src="images/live_stock.webp" alt="Textiles Industry" />
+        <p>Textiles Industry</p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<div class="more">
+  <button class="btn btn-primary">More Industry</button>
+</div>
+<section class="carousel-section">
+  <h2 class="section-title">What We Do</h2>
+  <p class="section-description">
+    We integrate the powerful Catchweight inventory feature on a leading Odoo ERP which helps the customers to get the freedom to manage their inventory and business operations based on both units and weights at a time. The end user gets the advantages of a 7 million user base ERP with the Catchweight feature.
+  </p>
+  
+  </section>
+  
+   
+   <div class="slider">
+    <div><img src="images/d1.png" alt="Image 1"></div>
+    <div><img src="images/d2.png" alt="Image 2"></div>
+    <div><img src="images/d3.png" alt="Image 3"></div>
+    <div><img src="images/d4.png" alt="Image 4"></div>
+  </div>
+
+  
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+  <script src="js/scripts.js"></script>
+
+<section class="contact-section">
+  
+  <div class="button-container">
+    <a href="https://join.skype.com" class="button skype" target="_blank">
+      <img src="images/skype.png" alt="Skype" class="button-icon"> 
+    </a>
+    <!-- <a href="https://wa.me/1234567890" class="button whatsapp" target="_blank">
+      <img src="whatsapp-icon.png" alt="WhatsApp" class="button-icon"> WhatsApp
+    </a> -->
+    <div class="more2">
+      <button class="btn btn-primary" onclick="window.open('https://wa.me/1234567890', '_blank')">WhatsApp</button>
+    </div>
+    
+  </div>
+  <h2>What our clients
+    think about us</h2>
+</section>
+
+<section id="testimonial-section" class="testimonial-section">
+  <div class="slider">
+    <!-- Slide 1 -->
+    <div class="testimonial-slide">
+      <div class="image-wrapper">
+        <img src="images/testi_1.png" alt="Client Image" class="client-image">
+        <div class="quote-icon">
+            <img src="images/testimonial.png" alt="Quote Icon">
+        </div>
+      </div>
+      <p class="testimonial-text">
+        I recommend working with Technaureus. The team is professional and always responding to my requests & feedback. They helped me with the implementation of 
+      </p>
+      <h3 class="client-name">Odoo ERP Consultant</h3>
+      <p class="client-location">France</p>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="testimonial-slide">
+      <div class="image-wrapper">
+        <img src="images/testi_2.png" alt="Client Image" class="client-image">
+        <div class="quote-icon">
+          <img src="images/testimonial.png" alt="Quote Icon">
+        </div>
+      </div>
+      <p class="testimonial-text">
+        The collaboration with Technaureus has been amazing. Their dedication to delivering top-notch services is impressive. They provided support for our Odoo project seamlessly.
+      </p>
+      <h3 class="client-name">IT Project Manager</h3>
+      <p class="client-location">Germany</p>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="testimonial-slide">
+      <div class="image-wrapper">
+        <img src="images/testi_3.png" alt="Client Image" class="client-image">
+        <div class="quote-icon">
+          <img src="images/testimonial.png" alt="Quote Icon">
+        </div>
+      </div>
+      <p class="testimonial-text">
+        Working with Technaureus has been a game-changer. Their knowledge and quick response to issues made the project seamless. Highly recommended!
+      </p>
+      <h3 class="client-name">Business Owner</h3>
+      <p class="client-location">USA</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="logo-slider-section" class="logo-slider-section">
+  <div class="logo-slider">
+   
+    <div class="logo-slide">
+      <img src="images/1.png" alt="Logo 1">
+    </div>
+    <div class="logo-slide">
+      <img src="images/2.png" alt="Logo 2">
+    </div>
+    <div class="logo-slide">
+      <img src="images/3.png" alt="Logo 3">
+    </div>
+    <div class="logo-slide">
+      <img src="images/4.png" alt="Logo 4">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c5.png" alt="Logo 5">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c6.png" alt="Logo 6">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c7.png" alt="Logo 7">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c8.png" alt="Logo 8">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c9.png" alt="Logo 9">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c10.png" alt="Logo 10">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c11.png" alt="Logo 11">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c12.png" alt="Logo 12">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c13.png" alt="Logo 13">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c14.png" alt="Logo 14">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c15.png" alt="Logo 15">
+    </div>
+    <div class="logo-slide">
+      <img src="images/c16.png" alt="Logo 16">
+    </div>
+  </div>
+</section>
+
+<section id="video-section" class="video-section">
+  <div class="container">
+    <div class="row">
+      <!-- Video Tile 1 -->
+      <div class="col-md-4 video-tile">
+        <div class="video-wrapper">
+          <iframe 
+            src="https://www.youtube.com/embed/VIDEO_ID_1" 
+            title="YouTube video" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-description">
+          <p><strong>Why catchweight in Odoo?</strong></p>
+          <p>Why catchweight in Odoo? | Odoo Sales | Odoo Catchweight Management | ERP For Fruits and Vegetables</p>
+        </div>
+      </div>
+
+    
+      <div class="col-md-4 video-tile">
+        <div class="video-wrapper">
+          <iframe 
+            src="https://www.youtube.com/embed/VIDEO_ID_2" 
+            title="YouTube video" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-description">
+          <p><strong>Why catchweight in Odoo?</strong></p>
+          <p>Why catchweight in Odoo? | Odoo Purchase | Odoo Catchweight Management | ERP for Textile Industry</p>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 video-tile">
+        <div class="video-wrapper">
+          <iframe 
+            src="https://www.youtube.com/embed/VIDEO_ID_3" 
+            title="YouTube video" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-description">
+          <p><strong>Why catchweight in Odoo?</strong></p>
+          <p>Why catchweight in Odoo? | Odoo Catchweight Management | Catch Weight Processing | Food ERP Software</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact-section" class="contact-section">
+  <div class="container">
+    <div class="contact-content text-center">
+      <h5>Let's Talk</h5>
+      <h2>Speak With Our Expert!</h2>
+      <form class="contact-form">
+        <div class="form-row">
+          <input type="text" placeholder="Name" class="form-input" required />
+        </div>
+        <div class="form-row">
+          <input type="email" placeholder="Email" class="form-input" required />
+        </div>
+        <div class="form-row">
+          <input type="tel" placeholder="Mobile" class="form-input" required />
+        </div>
+        <div class="form-row">
+          <input type="text" placeholder="Tell us more about our project" class="form-input" required />
+        </div>
+        <div class="form-row text-center">
+          <button type="submit" class="submit-btn">Send Request</button>
+        </div>
+      </form>
+    </div>
+       
+  <div class="circle"></div>
+  <div class="circle circle-1"></div>
+  <div class="circle circle-2"></div>
+  <div class="circle circle-3"></div>
+  </div>
+  </div>
+  
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+     
+      <div class="footer-column company-info">
+        <h2>CATCHW8</h2>
+        <p>Complete Catchweight Management ERP</p>
+        <address>
+          Technaureus Info Solutions Pvt. Ltd. <br />
+          KSITIL Special Economic Zone, Unit No. 2E, Second Floor, <br />
+          Sahya Building, Govt. Cyberpark, Nellikode PO, Kozhikode, Kerala 673016
+        </address>
+        <p>© Copyright 2024 Technaureus Info Solutions Pvt. Ltd.</p>
+      </div>
+
+      <!-- indus   -->
+      <div class="footer-column">
+        <h3>Our Industry</h3>
+        <ul>
+          <li>Dairy Industry</li>
+          <li>Poultry Industry</li>
+          <li>Seafood Industry</li>
+          <li>Live Stock</li>
+          <li>Fruits & Vegetables</li>
+          <li>Meat Industry</li>
+          <li>Fabric Industry</li>
+        </ul>
+      </div>
+      
+      
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li>Integration</li>
+          <li>Case Study</li>
+          <li>Blog</li>
+          <li>News</li>
+          <li>Clients</li>
+          <li>Tutorials</li>
+          <li>Privacy Policy</li>
+          <li>Sitemap</li>
+        </ul>
+    
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
